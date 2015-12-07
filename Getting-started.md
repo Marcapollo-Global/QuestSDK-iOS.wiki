@@ -15,3 +15,7 @@
     /* You can start request Quest backend now! */
 }];
 ```
+
+### Step 3. Start to request Quest backend.
+
+Once authorization is completed successfully, you can start to request Quest backend
